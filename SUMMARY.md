@@ -28,12 +28,20 @@
 
 ## Installing Fika
 
+```yaml
+hidden: true
+```
+
 * [Before installing Fika](installing-fika/before-installing-fika.md)
 * [Hardware requirements](installing-fika/hardware-requirements.md)
 * [Installation steps](installing-fika/installation.md)
 * [Hosting or joining](installing-fika/hosting-or-joining.md)
 
 ## Hosting a Fika server
+
+```yaml
+hidden: true
+```
 
 * [Choose your hosting method](hosting-a-fika-server/choose-your-hosting-method.md)
 * [Host using port forwarding](hosting-a-fika-server/host-using-port-forwarding.md)
@@ -42,11 +50,19 @@
 
 ## Testing connectivity
 
+```yaml
+hidden: true
+```
+
 * [Test port forward connectivity](testing-connectivity/test-port-forward-connectivity.md)
 * [Test VPN connectivity](testing-connectivity/test-vpn-connectivity/README.md)
   * [Ensuring direct connection](testing-connectivity/test-vpn-connectivity/ensuring-direct-connection.md)
 
 ## Joining a Fika server
+
+```yaml
+hidden: true
+```
 
 * [Choose your connection method](joining-a-fika-server/choose-your-connection-method.md)
 * [Connect using direct connection](joining-a-fika-server/join-using-direct-connection.md)
@@ -56,10 +72,18 @@
 
 ## Playing Fika
 
+```yaml
+hidden: true
+```
+
 * [Host or join a raid](playing-fika/host-or-join-a-raid.md)
 * [Hosting a raid](playing-fika/hosting-a-raid.md)
 * [Joining a raid](playing-fika/joining-a-raid.md)
 
 ## landing
+
+```yaml
+hidden: true
+```
 
 * [Congratulations](landing/congratulations.md)

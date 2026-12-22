@@ -132,6 +132,12 @@ Please follow the instructions for <a href="../hosting-a-fika-server/choose-your
 
 ***
 
+### :question:Why doesn't Fika use the party system?
+
+From the beginning, we didn't know much about the entire ecosystem of EFT, and as such the current implementation was easier to work with. The party system also has arbitrary limitations we don't want , e.g. max players. It also has no way to confirm that the host _can in fact host_.\
+\
+While we could program this, it takes a lot of time and we firmly believe that there is no reason to fix what isn't broken.
+
 ### :question:How do I uninstall Fika?
 
 Start `Fika-Installer` and choose `Uninstall Fika`.
