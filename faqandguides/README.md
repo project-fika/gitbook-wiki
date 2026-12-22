@@ -138,6 +138,8 @@ From the beginning, we didn't know much about the entire ecosystem of EFT, and a
 \
 While we could program this, it takes a lot of time and we firmly believe that there is no reason to fix what isn't broken.
 
+***
+
 ### :question:How do I uninstall Fika?
 
 Start `Fika-Installer` and choose `Uninstall Fika`.
